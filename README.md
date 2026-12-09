@@ -91,6 +91,14 @@ ________________________________________
 •	PC IP settings<br>
 •	Successful ping between PCs in different VLANs after routing<br>
 •	Successful ping between PCs in the same VLAN<br>
+<img width="1600" height="896" alt="WhatsApp Image 2026-11-18 at 18 11 32" src="https://github.com/user-attachments/assets/60b41b8b-a936-40bb-a422-56625eb34b6b" />
+<img width="1600" height="889" alt="picture 2" src="https://github.com/user-attachments/assets/98b26e8a-6287-450e-85f9-1e727714ec49" />
+<img width="1600" height="902" alt="p6" src="https://github.com/user-attachments/assets/8c11d7b6-deb6-418a-af0d-b97af3d3641c" />
+<img width="1600" height="899" alt="p5" src="https://github.com/user-attachments/assets/9350e9d2-9129-4c85-a09c-5b4b65ca8786" />
+<img width="1600" height="945" alt="p4" src="https://github.com/user-attachments/assets/d6571659-fd6b-4a94-b5be-0183c93fa332" />
+<img width="1600" height="852" alt="p3" src="https://github.com/user-attachments/assets/215b6d26-f335-4f44-814d-beec026214e4" />
+
+
 ________________________________________
 # Result
 Inter-VLAN routing was successfully configured using the Router-on-a-Stick method. PCs in different VLANs could communicate through the router.
